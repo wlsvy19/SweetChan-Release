@@ -1,1 +1,1 @@
-1a5c1218f8546256c7f00ae6f895999e7426bcb3b3f31b8ef91eedbdce6fc50b  installSweetChan.exe
+024b224554fb1537594afb34ea7ec2bcee83fac247c9fe0310c45d5d627c98a0  installSweetChan.exe
